@@ -1,0 +1,166 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090f20" />
+    <meta name="description" content="Portfolio personal de Marcos Romero Redondo, estudiante de Ingeniería Informática en la UCLM." />
+    <title>Marcos Romero Redondo — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Marcos Romero Redondo, inicio">MR<span>.</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menú</button>
+      <nav id="navigation" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#formacion">Formación</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero wrap" id="inicio">
+        <div class="hero-copy"> 
+          <p class="eyebrow"><span class="live-dot"></span> PORTFOLIO PERSONAL · 2026</p>
+          <h1>Hola, soy<br /><span class="name">Marcos.</span></h1>
+          <p class="hero-lede">Soy Marcos Romero Redondo, estudiante del <mark>Grado en Ingeniería Informática</mark> en la Universidad de Castilla-La Mancha.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#sobre-mi">Conóceme</a>
+            <a class="button cv-download" href="CV-Marcos-Romero-Redondo.pdf" download>Descargar CV (PDF)</a>
+            <a class="text-link" href="#formacion">Mi formación</a>
+          </div>
+          <p class="hero-note">Actualmente estudiando · Universidad de Castilla-La Mancha</p>
+        </div>
+        <figure class="terminal">
+          <figcaption>marcos.romero1@alu.uclm.es <span>~/portfolio</span></figcaption>
+          <div class="terminal-body">
+            <code><span class="prompt">$</span> <span class="command">cat perfil.txt</span></code>
+            <div class="monogram" aria-hidden="true">
+              <span>███    ███  ██████</span>
+              <span>████  ████  ██   ██</span>
+              <span>██ ████ ██  ██████</span>
+              <span>██  ██  ██  ██  ██</span>
+              <span>██      ██  ██   ██</span>
+            </div>
+            <p>Marcos Romero Redondo<br><span>Ingeniería Informática · UCLM</span></p>
+            <form class="terminal-input" hidden>
+              <label for="terminal-command"><span aria-hidden="true">$</span><span class="sr-only">Comando del porfolio</span></label>
+              <input id="terminal-command" placeholder="Escribe un comando" autocomplete="off" spellcheck="false" />
+              <button type="submit">Ejecutar</button>
+            </form>
+            <div class="terminal-shortcuts" hidden>
+              <button type="button">ls habilidades</button>
+              <button type="button">cat contacto.txt</button>
+              <button type="button">ayuda</button>
+            </div>
+            <div class="terminal-result" role="status" aria-live="polite"></div>
+          </div>
+        </figure>
+      </section>
+
+      <section class="intro-band">
+        <div class="wrap band-inner"><span class="band-mark" aria-hidden="true">&lt;/&gt;</span><p>Una primera impresión es el comienzo.<br /><strong>Lo importante es lo que construyes después.</strong></p><span class="band-side">ESTUDIANTE · EN CONSTRUCCIÓN</span></div>
+      </section>
+
+      <section class="section wrap about" id="sobre-mi">
+        <div class="section-heading"><p class="eyebrow">~/sobre-mi</p><h2>Un poco<br />de contexto<span>.</span></h2></div>
+        <img class="about-portrait" src="marcos-romero.png" alt="Marcos Romero Redondo con traje gris y corbata rosa en un mirador al anochecer" width="640" height="640" loading="lazy" />
+        <div class="about-content">
+          <p class="about-lede">Soy una persona con muchas ganas de <mark>aprender</mark> y en busca de nuevos retos.</p>
+          <p class="body-copy">Me llamo Marcos y soy de Ciudad Real.</p>
+          <p class="body-copy">Mi formación comenzó con la ESO y continuó con Bachillerato. Ahora sigo ampliando mis conocimientos en el Grado en Ingeniería Informática, especialmente en la especialización de Tecnologías de la Información.</p>
+        </div>
+        <dl class="profile-monitors" aria-label="Datos personales">
+          <div><dt>Nacimiento</dt><dd><time datetime="2005-01-17">17 de enero de 2005</time></dd></div>
+          <div><dt>Ciudad</dt><dd>Ciudad Real, España</dd></div>
+          <div><dt>Grado</dt><dd>Ingeniería Informática</dd></div>
+          <div><dt>Correo electrónico</dt><dd><a href="mailto:marcos.romero1@alu.uclm.es">marcos.romero1@alu.uclm.es</a></dd></div>
+          <div><dt>Inglés</dt><dd>B1</dd></div>
+        </dl>
+      </section>
+
+      <section class="learning" id="formacion">
+        <div class="wrap learning-inner">
+          <div class="section-heading"><p class="eyebrow">~/formacion</p><h2>Mi formación<span>.</span></h2><p class="section-desc">Las etapas académicas que forman mi recorrido hasta ahora.</p></div>
+          <div class="timeline">
+            <article class="timeline-item"><span class="timeline-year">ETAPA ANTERIOR</span><div><h3>Educación Secundaria Obligatoria</h3><p>ESO</p></div><span class="timeline-tag">FINALIZADA</span></article>
+            <article class="timeline-item"><span class="timeline-year">ETAPA ANTERIOR</span><div><h3>Bachillerato</h3><p>Formación académica previa al grado.</p></div><span class="timeline-tag">FINALIZADO</span></article>
+            <article class="timeline-item"><span class="timeline-year">CERTIFICACIÓN</span><div><h3>Inglés B1 · Aptis</h3><p>Certificación de inglés de nivel B1.</p></div><span class="timeline-tag">OBTENIDO</span></article>
+            <article class="timeline-item"><span class="timeline-year">ACTUALIDAD</span><div><h3>Grado en Ingeniería Informática</h3><p>Universidad de Castilla-La Mancha</p></div><span class="timeline-tag">EN CURSO</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap skills" id="habilidades" tabindex="-1">
+        <p class="eyebrow">~/habilidades</p>
+        <h2>Habilidades<span>.</span></h2>
+        <p class="section-desc">Durante la carrera voy adquiriendo habilidades en diversos lenguajes de programación.</p>
+        <ul class="skill-bar">
+          <li><span class="skill-icon" aria-hidden="true">JS</span><span class="skill-name">JavaScript</span></li>
+          <li><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><span class="skill-name">HTML &amp; CSS</span></li>
+          <li><span class="skill-icon" aria-hidden="true">&gt;&gt;&gt;</span><span class="skill-name">Python</span></li>
+          <li><span class="skill-icon" aria-hidden="true">SQL</span><span class="skill-name">SQL / Bases de datos</span></li>
+          <li><span class="skill-icon" aria-hidden="true">±</span><span class="skill-name">Git &amp; GitHub</span></li>
+        </ul>
+      </section>
+
+      <section class="section wrap" id="proyectos">
+        <p class="eyebrow">~/proyectos</p>
+        <h2>Proyectos<span>.</span></h2>
+        <div class="project-grid">
+          <article>
+            <img class="project-logo project-logo-round" src="esicamping.png" alt="Logo de ESICamping" width="160" height="160" loading="lazy" />
+            <div class="project-copy">
+              <h3>ESICamping</h3>
+              <p>Aplicación web para gestionar un camping.</p>
+            </div>
+            <a class="text-link" href="https://github.com/romero-ma17/ESICamping" aria-label="Ver ESICamping en GitHub">Ver en GitHub</a>
+          </article>
+          <article>
+            <img class="project-logo" src="balonmano-pozuelo.png" alt="Escudo del Club Balonmano Pozuelo" width="160" height="160" loading="lazy" />
+            <div class="project-copy">
+              <h3>Balonmano de Pozuelo</h3>
+              <p>SinMiedoAlExito, el proyecto web del balonmano de Pozuelo.</p>
+            </div>
+            <a class="text-link" href="https://github.com/ByesuXx/SinMiedoAlExito" aria-label="Ver SinMiedoAlExito en GitHub">Ver en GitHub</a>
+          </article>
+          <article>
+            <div class="project-copy">
+              <h3>BBDD</h3>
+              <p>Base de datos para la administración de una empresa, con gestión de empleados y nóminas.</p>
+            </div>
+            <a class="text-link" href="https://github.com/RaulMartinez30/BBDD" aria-label="Ver BBDD en GitHub">Ver en GitHub</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap learning-inner experience" id="experiencia">
+        <div class="section-heading">
+          <p class="eyebrow">~/experiencia</p>
+          <h2>Experiencia laboral<span>.</span></h2>
+        </div>
+        <div>
+          <h3>Formac.SA</h3>
+          <p class="body-copy">Trabajé como cortador de placas de prefabricado de hormigón.</p>
+          <ul class="work-seasons" aria-label="Temporadas trabajadas">
+            <li><strong>2026</strong> De julio a septiembre</li>
+            <li><strong>2025</strong> De julio a septiembre</li>
+            <li><strong>2024</strong> De julio a septiembre</li>
+            <li><strong>2023</strong> De julio a septiembre</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="contact wrap" id="contacto"><p class="eyebrow">~/contacto</p><h2>Seguimos en<br />contacto<span>.</span></h2><p>Puedes escribirme directamente a <a href="mailto:marcos.romero1@alu.uclm.es">marcos.romero1@alu.uclm.es</a>.</p><div class="contact-links"><a class="button button-dark" href="mailto:marcos.romero1@alu.uclm.es">Escríbeme</a></div></section>
+    </main>
+    <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#inicio">MR<span>.</span></a><p>Marcos Romero Redondo · 2026</p><a href="#inicio">Volver arriba</a></div></footer>
+  </body>
+</html>
